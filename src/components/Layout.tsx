@@ -274,7 +274,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <footer className="bg-[#0d1f2d] text-white py-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-sm">
-            © <a href="#" className="underline hover:text-[#00bcd4]">2024 BoVer Shipping B.V.</a> All Rights Reserved.
+            © <a href="#" className="underline hover:text-[#00bcd4]">BoVer Shipping B.V.</a> All Rights Reserved.
           </p>
         </div>
       </footer>
