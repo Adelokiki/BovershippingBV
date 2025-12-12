@@ -197,3 +197,16 @@ img {
 .animate-float-subtle {
   animation: float-subtle 4s ease-in-out infinite;
 }
+
+iframe[src*="bolt"],
+iframe[src*="stackblitz"],
+[class*="bolt-badge"],
+[id*="bolt-badge"],
+[class*="watermark"],
+[id*="watermark"],
+div[style*="bolt"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
